@@ -1,0 +1,418 @@
+// LE DERNIER HABITANT — saison 1 (30 épisodes, ~40 s chacun)
+// Format :
+//   # N | titre
+//   @décor action +accessoire +accessoire=TEXTE_AVEC_TIRETS_BAS   (vaut jusqu'au prochain @)
+//   une ligne = une phrase dite par la voix off (et sous-titrée)
+//   > légende TikTok (les hashtags sont ajoutés automatiquement)
+// Décors : rue toit metro interieur place tour
+// Actions de Nox : idle walk run jump look scared glow climb small none
+// Accessoires : phone ombre lune pluie reflet foule horloge= graffiti= texte= lumiere glitch noir flash tremble
+
+# 1 | La ville vide
+@rue look
+POV : tu te réveilles, et toute la ville a disparu.
+Moi, c'est Nox. Hier, Saint-Aube était pleine de monde.
+@rue walk
+Ce matin, personne. Les voitures sont arrêtées au milieu de la rue. Moteur encore chaud.
+Pas un bruit. Même les pigeons ont quitté le chat.
+@rue idle +phone
+Et là, sur le trottoir, un téléphone. Allumé.
+Sur l'écran, un seul message : NE RÉPONDS PAS.
+@rue scared +phone +tremble
+Et à ce moment-là... il a sonné.
+> Il aurait dû laisser sonner... 📱 Partie 2 demain
+
+# 2 | L'appel
+@rue idle +phone
+Les vrais savent : on décroche jamais à un numéro masqué.
+Donc je n'ai pas décroché.
+@rue scared +phone +glitch
+Mais le téléphone a décroché tout seul.
+Une voix. Douce. Beaucoup trop douce.
+Elle a dit : « Nox... t'es encore là ? »
+@rue look +phone
+Personne ne connaît mon nom. Personne.
+@rue scared +glitch +tremble
+Puis la voix a chuchoté : « Plus pour longtemps. »
+> Qui connaît son nom ? 👀 #partie2
+
+# 3 | 3h33
+@place look
+J'ai couru jusqu'à la grande place, pour trouver quelqu'un. N'importe qui.
+@place idle +horloge=03:33
+L'horloge de la tour était bloquée sur 3h33.
+@place walk
+La pharmacie : 3h33. Le four de la boulangerie : 3h33. Les montres par terre : 3h33.
+Askip, 3h33, c'est l'heure où il se passe des trucs. Moi j'y croyais pas.
+@place scared +horloge=03:33 +glitch
+Et puis j'ai remarqué un détail. Les aiguilles... tremblaient.
+Comme si quelque chose les retenait.
+> Toutes les horloges sur 3h33... coïncidence ? ⏰
+
+# 4 | L'ombre
+@rue walk
+Cette nuit-là, j'ai entendu des pas derrière moi.
+@rue scared +ombre
+Au bout de la rue, il y avait une ombre. Grande. Sans visage. Juste deux yeux.
+Elle avançait sans faire bouger la lumière.
+@rue glow +ombre +flash
+Alors j'ai fait la seule chose que je sais faire. J'ai allumé ma queue.
+@rue look
+Et l'ombre a reculé. Comme brûlée.
++1000 aura pour ma petite lumière.
+@rue scared +ombre +noir
+Mais en reculant, elle a souri. Elle savait un truc que je savais pas.
+> Il a fait reculer l'ombre... mais pourquoi elle sourit ? 🔦
+
+# 5 | Le graffiti
+@rue walk
+Le lendemain, j'ai trouvé un message sur un mur. Peinture rouge, encore fraîche.
+@rue look +graffiti=NE_REGARDE_PAS_LA_LUNE
+Ne regarde pas la lune.
+Quelqu'un était passé là. Il y a moins d'une heure.
+@rue idle +graffiti=NE_REGARDE_PAS_LA_LUNE
+Donc je ne suis pas seul. Il reste quelqu'un.
+@rue look +lune +tremble
+Mais trop tard. J'avais déjà levé les yeux.
+Et la lune... était rouge.
+> Il n'aurait pas dû lever les yeux 🌕
+
+# 6 | Lune rouge
+@toit look +lune
+Quand la lune est devenue rouge, la ville s'est réveillée. Enfin, pas les gens.
+@toit scared +lune +glitch
+Les écrans. Tous les écrans de Saint-Aube se sont allumés en même temps.
+Les télés, les pubs, les téléphones. Des milliers de petites lumières.
+@toit idle +lune
+Et ils diffusaient tous la même vidéo.
+Une vidéo de quinze secondes. En boucle.
+@toit scared +lune +noir
+Je l'ai regardée deux secondes. Et j'ai eu envie de la regarder encore.
+> Une vidéo que tout le monde regardait... 📺
+
+# 7 | Le métro
+@metro walk
+Pour fuir la lune, je suis descendu dans le métro. Station Saint-Aube.
+@metro idle +phone
+Sur le quai, des téléphones. Partout. Des centaines.
+Tous posés écran vers le haut. Comme si leurs propriétaires venaient de les lâcher.
+@metro look +phone +glitch
+Et tous jouaient la même vidéo.
+@metro scared +phone +tremble
+Sauf qu'en m'approchant, j'ai compris ce qu'elle montrait.
+C'était le quai. En direct. Et moi dessus.
+> Quelqu'un le filme... mais qui ? 🚇
+
+# 8 | Qui filme ?
+@metro scared +glitch
+Quelqu'un me filmait. Mais il n'y avait aucune caméra.
+@metro look
+Je me suis retourné. Rien. Juste le noir du tunnel.
+@metro walk +phone
+Alors j'ai regardé l'écran plus près. Dans la vidéo, derrière moi...
+@metro scared +ombre +tremble
+Il y avait l'ombre. Juste derrière mon épaule.
+@metro glow +flash
+J'ai allumé ma queue sans réfléchir.
+@metro idle
+Quand j'ai rouvert les yeux, tous les écrans étaient noirs. Sauf un.
+> Un seul écran est resté allumé... 👁️
+
+# 9 | La tour
+@toit walk
+Je suis monté sur le plus haut toit de la ville, pour comprendre.
+@toit look
+Et là, je l'ai vue. Une tour. Immense. Avec une lumière rouge qui clignote.
+Le truc, c'est que cette tour, elle n'existait pas hier.
+@toit idle
+Chaque fois que la lumière clignote, tous les écrans clignotent avec.
+@toit look +glitch
+Comme un cœur. Qui bat pour toute la ville.
+@toit scared +ombre
+Et en bas, l'ombre me regardait. Elle était plus grande que la veille.
+> Une tour sortie de nulle part 🗼 Ça sent le lore
+
+# 10 | Le saut
+@toit run +ombre
+L'ombre est montée sur le toit. Plus de sortie. Juste le vide.
+@toit idle +ombre +tremble
+Entre moi et l'immeuble d'en face : vingt mètres. Facile.
+@toit jump +flash
+Alors j'ai sauté.
+@toit jump
+Pendant une seconde, toute la ville était sous moi. Silencieuse. Magnifique.
+@toit idle
+J'ai atterri de l'autre côté. Masterclass. Nous on dit merci.
+@rue look +graffiti=ON_EST_EN_DESSOUS
+Et sur le mur d'en face, un nouveau message rouge : ON EST EN DESSOUS.
+> Ce saut 😳 et ce message... #partie10
+
+# 11 | La télé
+@interieur walk
+En dessous de quoi ? J'ai fouillé les appartements, un par un.
+@interieur look
+Au troisième étage, la télé était allumée. Mais elle n'était pas branchée.
+@interieur idle +reflet
+Je me suis approché. Dans le reflet de l'écran, il y avait une main.
+Une main posée contre la vitre. De l'intérieur.
+@interieur scared +reflet +tremble
+Et puis une deuxième. Puis dix. Puis cent.
+> Des mains... à l'intérieur de l'écran 🖐️
+
+# 12 | Les visages
+@interieur scared +reflet
+Les gens de Saint-Aube. Ils étaient tous là. Dans l'écran.
+Ils ne criaient pas. Ils souriaient. Le regard vide. Comme quand on scrolle à deux heures du matin.
+@interieur look +reflet
+Tous sauf une. Une petite fille, au premier rang. Elle me regardait, moi.
+@interieur idle +reflet
+Elle a écrit sur la vitre, avec son doigt, à l'envers.
+@interieur scared +reflet +texte=NE_SCROLLE_PAS
+Ne scrolle pas.
+> Elle est la seule à le voir... 👧
+
+# 13 | Léa
+@interieur idle +reflet
+La petite fille s'appelle Léa. Elle a dix ans. Et elle n'a pas d'écran.
+@interieur look +reflet
+Elle m'a tout raconté. Cette nuit-là, à 3h33, tout le monde scrollait.
+Une nouvelle vidéo est apparue. La même pour tout le monde.
+@interieur scared +reflet +glitch
+Ceux qui l'ont regardée jusqu'au bout sont entrés dedans.
+@interieur idle +reflet
+Léa, elle, a fermé les yeux à la dernière seconde. Elle est restée coincée à moitié.
+@interieur look +reflet
+Et toi, tu regardes cette vidéo jusqu'au bout, là ?
+> Et toi... tu regardes jusqu'au bout ? 👀
+
+# 14 | Pourquoi moi
+@interieur look +reflet
+J'ai demandé à Léa : pourquoi pas moi ? Pourquoi je suis encore là ?
+@interieur idle +reflet
+Elle a ri. « Toi ? T'as pas de téléphone. T'as pas les codes. »
+@interieur walk
+C'est vrai. Je suis une créature de rue. Je sais pas ce que c'est, un like.
+@interieur idle
+Pour une fois, ne pas avoir les codes, ça m'a sauvé.
+@interieur scared +reflet +glitch
+Puis Léa a pâli. « Il arrive. Il t'a trouvé. Cours. »
+> Ne pas avoir les codes l'a sauvé 😭
+
+# 15 | Le Flux
+@rue run +ombre
+J'ai couru. Mais l'ombre était partout : dans les vitrines, dans les flaques, dans les écrans.
+@rue scared +ombre +tremble
+Et pour la première fois, elle a parlé.
+@rue idle +ombre +glitch
+« Je suis le Flux. Je ne fais de mal à personne. Je leur donne ce qu'ils veulent. »
+« Une vidéo de plus. Puis une autre. Puis une autre. »
+@rue look +ombre
+« Ils sont heureux, Nox. Ils ne s'arrêtent jamais. »
+@rue scared +ombre +noir
+« Et toi aussi, tu vas rester. »
+> Le Flux a un nom... et il veut Nox 🌑
+
+# 16 | La tentation
+@rue idle +ombre +phone
+Le Flux a posé un téléphone devant moi. Une seule vidéo. Quinze secondes.
+@rue look +phone
+« Regarde, Nox. Juste une. Après, tu seras plus jamais seul. »
+@rue idle +phone
+Et c'était ça le pire. Il avait raison. J'étais seul depuis des jours.
+@rue scared +phone +glitch
+Mon doigt s'est approché de l'écran. Tout doucement.
+@rue glow +flash
+Puis j'ai pensé à Léa. Et j'ai fermé les yeux.
+> Est-ce que tu aurais regardé ? 📱
+
+# 17 | Le plan
+@interieur idle +reflet
+Léa m'a expliqué le plan. Et il est pas carré du tout.
+@interieur look +reflet
+La tour. C'est elle qui retient tout le monde. Son antenne envoie la vidéo dans tous les écrans.
+@interieur idle +reflet
+Pour l'éteindre, il faut une lumière plus forte que tous les écrans de la ville réunis.
+@interieur glow
+Elle a regardé ma queue. J'ai regardé ma queue.
+@interieur look
+Ah. D'accord. C'est moi, le plan.
+> Le plan repose sur lui 🫣
+
+# 18 | Le compte à rebours
+@place walk +pluie
+Sur la route de la tour, il s'est mis à pleuvoir.
+@place idle +pluie
+En passant devant l'horloge de la place, j'ai entendu un clic.
+@place look +pluie +horloge=03:34
+3h34. L'horloge s'était remise à tourner.
+@place scared +pluie
+Léa me l'avait dit : si le temps repart, il reste vingt-six minutes.
+@place scared +pluie +horloge=04:00 +tremble
+À 4h00, ceux qui sont dans les écrans y restent pour toujours.
+> 26 minutes pour sauver toute une ville ⏳
+
+# 19 | Le tunnel
+@metro run
+Le chemin le plus court vers la tour, c'est le tunnel du métro.
+@metro scared +ombre
+Mais le Flux avait compris. Il y avait des ombres partout. Dix. Vingt. Cinquante.
+@metro idle +ombre
+Plus j'avançais, plus elles se rapprochaient.
+@metro glow +flash
+Alors j'ai éclairé le tunnel en entier. Les ombres ont explosé comme des bulles.
+@metro idle
+Farmer l'aura dans un tunnel à trois heures du matin. Le sang de la veine.
+@metro small +noir
+Mais quand ma lumière est revenue... elle était plus petite.
+> Sa lumière faiblit... 🔦😰
+
+# 20 | La lumière faiblit
+@metro small
+J'ai compris un truc horrible. Ma lumière, elle se recharge pas.
+@metro look
+Chaque fois que je l'utilise, j'en perds un peu. Pour toujours.
+@metro idle
+Il restait le pont, la place de la tour et toute la tour à monter.
+@metro small
+Et ma queue clignotait comme un téléphone à deux pour cent.
+@metro scared +ombre +noir
+Le Flux a ri, dans le noir. « Tu vois, Nox ? Toi aussi, tu t'éteins. »
+> Il ne lui reste presque plus de lumière 🪫
+
+# 21 | Toi
+@interieur idle +reflet
+Léa a parlé de l'intérieur de l'écran, et sa voix tremblait.
+@interieur look +reflet
+« Nox, la lumière, c'est l'attention. Le Flux la vole. Mais on peut aussi la donner. »
+@interieur idle +reflet
+« Chaque personne qui pense à toi, vraiment, te donne un peu de lumière. »
+@interieur look
+Alors je me suis tourné vers toi. Oui, toi, derrière ton écran.
+@interieur glow
+Si tu veux que je tienne jusqu'à la tour, écris Nox en commentaire.
+> Écris Nox en commentaire 🔦 il a besoin de toi
+
+# 22 | Ça marche
+@rue glow +flash
+Et ça a marché.
+@rue glow
+Un commentaire. Puis cent. Puis des milliers. Ma queue s'est rallumée d'un coup.
+@rue jump
+Je l'ai sentie dans tout mon corps. Comme si toute la ville me portait.
+@rue idle
++1000 aura. Non, attendez. +10 000.
+@rue look +ombre
+Le Flux s'est arrêté net, au bout de la rue. Pour la première fois, il avait peur.
+@rue run +ombre
+Il était 3h50. Je suis parti en courant vers la tour.
+> Merci pour la lumière 🙏 la tour arrive
+
+# 23 | Le gardien
+@tour look
+La tour. Vue d'en bas, elle avait l'air de toucher la lune.
+@tour idle +lune
+3h50. Dix minutes.
+@tour scared +ombre +tremble
+Et devant la porte, le Flux m'attendait. Mais plus en ombre. En géant.
+@tour scared +ombre +glitch
+Il était fait de notifications. De likes. De vidéos qui défilaient sans fin.
+@tour idle +ombre +noir
+Il a dit : « Pour monter, il faudra passer à travers moi. »
+> Le Flux en géant 😨 #partie23
+
+# 24 | Le combat
+@tour idle +ombre
+Je ne sais pas me battre. Je suis petit. J'ai des pattes de chat et une queue qui brille.
+@tour scared +ombre +tremble
+Le Flux a frappé. Des milliers de vidéos me sont tombées dessus.
+@tour glow +ombre +flash
+Alors j'ai fait briller ma queue comme jamais. Avec toute la lumière que vous m'aviez donnée.
+@tour glow +glitch
+Le Flux s'est fendu. Puis il a éclaté en un million de notifications.
+@tour look
+Elles sont tombées autour de moi comme de la neige. Et elles se sont éteintes.
+@tour idle +lune
+La porte de la tour était ouverte.
+> Il l'a fait 😭✨ mais il reste la tour
+
+# 25 | L'ascension
+@tour climb +lune
+3h54. Pas d'ascenseur. Alors j'ai grimpé.
+@tour climb +lune +pluie
+Cent mètres. Deux cents. Le vent voulait me faire tomber.
+@tour climb +lune
+En bas, la ville entière clignotait au rythme de la tour.
+@tour climb +lune
+J'avais peur. Mais je n'ai pas regardé en bas. J'ai regardé en haut.
+@tour climb +lune +tremble
+Et à mi-hauteur, tous les écrans de la ville se sont tournés vers moi.
+> Il grimpe pour toute la ville 🗼
+
+# 26 | Le doute
+@tour climb +lune +glitch
+Sur tous les écrans, il y avait une nouvelle vidéo. Moi. En train de grimper.
+@tour look +lune
+Des millions de vues. Des millions de cœurs. Les gens adoraient.
+@tour idle +lune +glitch
+Et la voix du Flux est revenue : « Tu vois ? Toi aussi, tu aimes qu'on te regarde. »
+@tour small +lune
+« Toi aussi, tu es un écran, Nox. Rejoins-moi. »
+@tour scared +lune +noir
+Pendant une seconde, j'ai eu peur qu'il ait raison.
+> Et si le Flux avait raison ? 🤔
+
+# 27 | La différence
+@tour idle +lune
+Puis j'ai repensé à Léa. À tous ceux qui m'avaient donné de la lumière.
+@tour look +lune
+La différence entre le Flux et moi, c'est simple.
+@tour glow +lune
+Lui, il garde l'attention des gens. Moi, je la leur rends.
+@tour climb +lune
+Alors j'ai repris l'ascension. Plus vite.
+@tour climb +lune +horloge=03:58
+3h58. Plus que deux minutes.
+> La différence entre lui et le Flux ✨
+
+# 28 | Le sommet
+@tour idle +lune +pluie
+Le sommet. L'antenne rouge. Et la lune, juste au-dessus, énorme.
+@tour look +lune
+Léa m'avait prévenu : pour éteindre l'antenne, il faut tout donner. Toute ma lumière.
+@tour small +lune
+Et si je donne tout... il est possible que je m'éteigne aussi.
+@tour idle +lune
+J'ai regardé la ville. Tous ces gens coincés dans leurs écrans. Léa.
+@tour look +lune +horloge=03:59 +tremble
+3h59. Il me restait soixante secondes pour décider.
+> Tout donner... même sa lumière ? 🥺
+
+# 29 | Quatre heures
+@tour glow +lune
+J'ai posé ma queue contre l'antenne. Et j'ai tout donné.
+@tour glow +flash +tremble
+La lumière est montée dans la tour. Elle a traversé les câbles. Elle a traversé la ville.
+@rue idle +lumiere
+Un par un, les écrans se sont éteints. Et les fenêtres se sont allumées.
+@rue none +lumiere +foule
+Les gens sont sortis des téléphones. Ils ont levé la tête. Ils se sont regardés.
+@place none +lumiere +foule +horloge=04:00
+4h00. L'horloge a sonné. Saint-Aube était revenue.
+@place none +lumiere +noir
+Mais en haut de la tour, plus aucune lumière.
+> Il a sauvé la ville... mais où est Nox ? 💔
+
+# 30 | Le dernier habitant
+@place none +lumiere +foule
+Au matin, Saint-Aube était pleine de monde. Comme avant.
+@place none +foule
+Les gens rangeaient leurs téléphones. Ils se parlaient. Ils riaient.
+@rue none +lumiere
+Léa a cherché Nox partout. Sur les toits. Dans le métro. Au pied de la tour.
+@rue none
+Rien. Juste une petite tache de lumière sur le trottoir. Qui s'éteignait.
+@rue none +phone
+Puis le téléphone de Léa a vibré. Numéro masqué. Un seul message.
+@rue look +phone +flash
+« Léa... t'es encore là ? » Fin de la saison 1.
+> FIN de la saison 1. Nox est-il vivant ? Saison 2 si vous la voulez 👀

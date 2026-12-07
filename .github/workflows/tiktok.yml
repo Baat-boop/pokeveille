@@ -1,0 +1,73 @@
+name: Épisode TikTok du jour
+
+on:
+  schedule:
+    # 16h07 UTC = 17h07 à Paris en hiver (18h07 en été) : prêt pour publier entre 18h et 20h.
+    - cron: '7 16 * * *'
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Numéro d'épisode (vide = celui du jour)"
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  episode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Numéro de l'épisode
+        id: n
+        run: |
+          N="${{ inputs.episode }}"
+          if [ -z "$N" ]; then
+            N=$(( ( $(date -u +%s) - $(date -u -d "$(cat tiktok/debut.txt)" +%s) ) / 86400 + 1 ))
+          fi
+          LAST=$(grep -c '^# ' tiktok/saison1.txt)
+          if [ "$N" -lt 1 ] || [ "$N" -gt "$LAST" ]; then echo "Épisode $N hors saison (1-$LAST) : rien à faire."; N=0; fi
+          echo "n=$N" >> "$GITHUB_OUTPUT"
+
+      - name: Outils (ffmpeg, voix Piper)
+        if: steps.n.outputs.n != '0'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -q piper-tts numpy pillow
+
+      - uses: actions/cache@v4
+        if: steps.n.outputs.n != '0'
+        with:
+          path: ~/voix
+          key: piper-fr_FR-tom-medium
+
+      - name: Télécharger la voix (une seule fois, ensuite en cache)
+        if: steps.n.outputs.n != '0'
+        run: |
+          mkdir -p ~/voix && cd ~/voix
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/tom/medium/fr_FR-tom-medium
+          [ -f voix.onnx ] || curl -sSfL -o voix.onnx "$B.onnx"
+          [ -f voix.onnx.json ] || curl -sSfL -o voix.onnx.json "$B.onnx.json"
+
+      - name: Fabriquer la vidéo
+        if: steps.n.outputs.n != '0'
+        run: python tiktok/render.py ${{ steps.n.outputs.n }} --voice ~/voix/voix.onnx --out sortie
+
+      - uses: actions/upload-artifact@v4
+        if: steps.n.outputs.n != '0'
+        with:
+          name: episode-${{ steps.n.outputs.n }}
+          path: sortie/
+          retention-days: 30
+
+      - name: Envoyer sur Discord (vidéo + légende à copier)
+        if: steps.n.outputs.n != '0'
+        env:
+          WEBHOOK: ${{ secrets.TIKTOK_DISCORD_WEBHOOK_URL || secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          [ -n "$WEBHOOK" ] || { echo "Pas de webhook Discord : la vidéo est dans les artefacts du run."; exit 0; }
+          F=$(ls sortie/*.mp4)
+          python3 -c "import json,sys; t=open(sys.argv[1]).read(); print(json.dumps({'content': '🎬 **Épisode du jour prêt à publier**\nLégende à copier :\n\`\`\`\n'+t+'\n\`\`\`'}))" "${F%.mp4}.txt" > sortie/payload.json
+          curl -sSf -F "payload_json=<sortie/payload.json" -F "files[0]=@$F" "$WEBHOOK" > /dev/null
