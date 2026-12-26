@@ -1,0 +1,53 @@
+{
+ "lastRunAt": "2026-12-26T22:06:47.248Z",
+ "webhookConfigured": true,
+ "alertsThisRun": 36,
+ "alertsSent": 0,
+ "sources": [
+  {
+   "id": "pokemanias",
+   "name": "Pokémania",
+   "type": "shopify",
+   "ok": true,
+   "count": 41,
+   "available": 30,
+   "ms": 2276
+  },
+  {
+   "id": "leshiny",
+   "name": "LeShiny (Hérault)",
+   "type": "shopify",
+   "ok": true,
+   "count": 157,
+   "available": 57,
+   "ms": 2198
+  },
+  {
+   "id": "sneyzen",
+   "name": "Sneyzen Corp (Paris)",
+   "type": "shopify",
+   "ok": true,
+   "count": 884,
+   "available": 181,
+   "ms": 8214
+  },
+  {
+   "id": "hikaru",
+   "name": "Hikaru Distribution (Paris)",
+   "type": "shopify",
+   "ok": true,
+   "count": 4107,
+   "available": 309,
+   "ms": 36522
+  },
+  {
+   "id": "dealabs",
+   "name": "Dealabs",
+   "type": "dealabs",
+   "ok": true,
+   "count": 5,
+   "available": 0,
+   "ms": 2576
+  }
+ ]
+}
